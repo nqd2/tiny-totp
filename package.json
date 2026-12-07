@@ -1,0 +1,52 @@
+{
+  "name": "tiny-totp",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency RFC 6238 TOTP generator using the Web Crypto API (Node.js, browsers, and edge runtimes)",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "require": "./index.cjs"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.cjs",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "totp",
+    "otp",
+    "2fa",
+    "mfa",
+    "authenticator",
+    "rfc6238",
+    "webcrypto",
+    "zero-dependency",
+    "tiny"
+  ],
+  "author": "nqd2 <quyduc1445@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nqd2/tiny-totp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nqd2/tiny-totp/issues"
+  },
+  "homepage": "https://github.com/nqd2/tiny-totp#readme"
+}
